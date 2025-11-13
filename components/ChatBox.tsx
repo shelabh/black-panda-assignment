@@ -66,7 +66,7 @@ export function ChatBox({ slug, startedOverride }: ChatBoxProps) {
         <button
           type="submit"
           disabled={loading || question.trim().length === 0 || !isStarted}
-          className="rounded-md bg-black text-white px-4 py-2 text-sm disabled:opacity-60 dark:bg-white dark:text-black"
+          className="rounded-md  text-white px-4 py-2 text-sm disabled:opacity-60 dark:text-black"
         >
           {loading ? "Asking..." : "Ask"}
         </button>
@@ -78,7 +78,7 @@ export function ChatBox({ slug, startedOverride }: ChatBoxProps) {
       )}
       {error && <p className="text-sm text-red-600 mt-3">{error}</p>}
       {answer && isStarted && (
-        <div className="mt-4 rounded-md bg-zinc-50 dark:bg-zinc-900 p-3 text-sm whitespace-pre-wrap">
+        <div className="mt-4 rounded-md  p-3 text-sm whitespace-pre-wrap">
           {answer}
         </div>
       )}

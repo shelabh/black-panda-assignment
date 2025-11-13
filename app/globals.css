@@ -3,6 +3,9 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --surface: #f8f8f8;
+  --muted: #525252;
+  --border: #e5e5e5;
 }
 
 @theme inline {
@@ -16,7 +19,26 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --surface: #0f0f0f;
+    --muted: #a1a1aa;
+    --border: #27272a;
   }
+}
+
+/* Explicit user theme override via data-theme on <html> */
+html[data-theme="light"] {
+  --background: #ffffff;
+  --foreground: #171717;
+  --surface: #f8f8f8;
+  --muted: #525252;
+  --border: #e5e5e5;
+}
+html[data-theme="dark"] {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --surface: #0f0f0f;
+  --muted: #a1a1aa;
+  --border: #27272a;
 }
 
 body {

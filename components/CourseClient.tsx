@@ -34,7 +34,7 @@ export function CourseClient({ slug, description, content }: CourseClientProps) 
 
       <section className="mt-8 space-y-4">
         <h2 className="text-xl font-medium">Lesson</h2>
-        <pre className="whitespace-pre-wrap rounded-lg border border-zinc-200 dark:border-zinc-800 p-4 text-sm bg-zinc-50 dark:bg-zinc-900">
+        <pre className="whitespace-pre-wrap rounded-lg border border-zinc-200 dark:border-zinc-800 p-4 text-sm ">
           {content}
         </pre>
         <h3 className="text-lg font-medium mt-6">AI Tutor</h3>
